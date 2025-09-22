@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra - Empório do Trem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="Logo da Empório do Trem" class="logo">
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section class="form-container">
+            <h2>Finalizar Compra</h2>
+            <form class="checkout-form" method="post">
+                <fieldset>
+                    <legend>Informações Pessoais</legend>
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+                    
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Endereço de Entrega</legend>
+                    <label for="endereco">Endereço:</label>
+                    <input type="text" id="endereco" name="endereco" required>
+                    
+                    <label for="cidade">Cidade:</label>
+                    <input type="text" id="cidade" name="cidade" required>
+                    
+                    <label for="cep">CEP:</label>
+                    <input type="text" id="cep" name="cep" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Dados de Pagamento</legend>
+                    <label for="cartao">Número do Cartão:</label>
+                    <input type="text" id="cartao" name="cartao" placeholder="0000 0000 0000 0000" required>
+                    
+                    <label for="validade">Validade:</label>
+                    <input type="text" id="validade" name="validade" placeholder="MM/AA" required>
+                    
+                    <label for="cvv">CVV:</label>
+                    <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                </fieldset>
+
+                <button type="submit" id="Finalizar" class="btn-finalizar">Finalizar Compra</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2025 Empório do Trem. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
